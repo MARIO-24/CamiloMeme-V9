@@ -1,12 +1,33 @@
-# React + Vite
+Web-App-V9
+🔐 Web-APP Camilo
+Este proyecto es una aplicación web construida con React que permite a los usuarios registrarse e iniciar sesión utilizando Firebase Authentication.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+El objetivo es mostrar una arquitectura simple de frontend y backend en React con integración a Firebase para manejar la autenticación de manera segura y escalable.
 
-Currently, two official plugins are available:
+🚀 Tecnologías utilizadas
+React (Frontend y lógica de componentes)
+Firebase Authentication (Manejo de usuarios)
+Firebase Firestore (Base de datos para almacenar perfiles)
+React Router DOM (Navegación entre pantallas)
+TailwindCSS / CSS Modules (Estilos, opcional)
+Vite / Create React App (Entorno de desarrollo)
+⚙️ Funcionalidades principales
+✅ Registro de usuarios con correo y contraseña
+✅ Inicio de sesión con validación en Firebase
+✅ Persistencia de sesión (el usuario sigue logueado tras recargar la página)
+✅ Cierre de sesión
+✅ Protección de rutas privadas (solo accesibles si estás logueado)
+✅ Almacenamiento de información adicional en Firestore (ejemplo: nombre de usuario, fecha de registro)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⬇️ Cómo descargar el proyecto
 
-## Expanding the ESLint configuration
+Tienes dos formas:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clonando el repositorio (recomendado)
+git clone https://github.com/tuusuario/proyecto-firebase-react.git
+cd proyecto-firebase-react
+▶️ Cómo ejecutar el proyecto
+
+Instala dependencias:
+
+npm install
